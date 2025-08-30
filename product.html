@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Details - Shevera</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/product.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <a href="index.html"><h1>Shevera</h1></a>
+        </div>
+        <div class="search-bar">
+          <input
+            type="text"
+            placeholder="Search products..."
+            data-placeholder-key="searchPlaceholder"
+          />
+          <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="nav-links">
+          <a href="cart.html"
+            ><i class="fas fa-shopping-cart"></i>
+            <span data-key="cartLink">Cart</span></a
+          >
+          <a href="login.html"
+            ><i class="fas fa-user"></i>
+            <span data-key="loginLink">Login</span></a
+          >
+          <div class="language-switcher" id="languageSwitcher">
+            <div class="current-lang">
+              <i class="fas fa-globe"></i>
+              <span data-key="language">English</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="language-dropdown">
+              <div class="language-option" data-lang="en">
+                <img src="https://flagcdn.com/w40/us.png" alt="English" />
+                English
+              </div>
+              <div class="language-option" data-lang="ar">
+                <img src="https://flagcdn.com/w40/sa.png" alt="Arabic" />
+                العربية
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="product-container">
+      <div class="product-details">
+        <div class="product-images">
+          <div class="main-image">
+            <img src="" alt="Product Image" id="mainImage" />
+          </div>
+          <div class="thumbnail-images" id="thumbnails">
+            <!-- Thumbnails will be added dynamically -->
+          </div>
+        </div>
+        <div class="product-info">
+          <h1 id="productName"></h1>
+          <div class="product-rating">
+            <div class="stars">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+            </div>
+            <span>(4.5/5)</span>
+          </div>
+          <div class="product-price">
+            <span class="current-price" id="productPrice"></span>
+            <span class="original-price" id="originalPrice"></span>
+            <span class="discount" id="discount"></span>
+          </div>
+          <div class="product-description">
+            <h3 data-key="productDescriptionTitle">Description</h3>
+            <p id="productDescription"></p>
+          </div>
+          <div class="product-options">
+            <div class="quantity-selector">
+              <label data-key="quantityLabel">Quantity:</label>
+              <div class="quantity-controls">
+                <button onclick="updateQuantity(-1)">-</button>
+                <span id="quantity">1</span>
+                <button onclick="updateQuantity(1)">+</button>
+              </div>
+            </div>
+          </div>
+          <div class="action-buttons">
+            <button class="add-to-cart" onclick="addToCart()">
+              <i class="fas fa-shopping-cart"></i>
+              <span data-key="addToCart">Add to Cart</span>
+            </button>
+            <button class="buy-now" onclick="buyNow()" data-key="buyNow">
+              Buy Now
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <section class="related-products">
+        <h2 data-key="relatedProducts">Related Products</h2>
+        <div class="product-grid">
+          <!-- Related products will be added dynamically -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 data-key="aboutShevera">About Shevera</h3>
+          <ul>
+            <li><a href="#" data-key="aboutUs">About Us</a></li>
+            <li><a href="#" data-key="careers">Careers</a></li>
+            <li><a href="#" data-key="contactUs">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 data-key="help">Help</h3>
+          <ul>
+            <li><a href="#" data-key="shippingInfo">Shipping Info</a></li>
+            <li><a href="#" data-key="returns">Returns</a></li>
+            <li><a href="#" data-key="faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 data-key="connectWithUs">Connect With Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-key="copyright">&copy; 2025 Shevera. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="js/translations.js"></script>
+    <script src="js/product.js"></script>
+    <script src="js/translate.js"></script>
+  </body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shevera - Online Shopping</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <script type="text/javascript">
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement(
+          {
+            pageLanguage: "en",
+            includedLanguages: "en,ar",
+            layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+            autoDisplay: false,
+          },
+          "google_translate_element"
+        );
+      }
+    </script>
+    <script
+      type="text/javascript"
+      src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"
+    ></script>
+  </head>
+  <body>
+    <div id="google_translate_element" style="display: none"></div>
+    <header>
+      <nav class="navbar">
+        <div class="logo">
+          <h1>Shevera</h1>
+        </div>
+        <div class="search-bar">
+          <input
+            type="text"
+            placeholder="Search products..."
+            data-placeholder-key="searchPlaceholder"
+          />
+          <button><i class="fas fa-search"></i></button>
+        </div>
+        <div class="nav-links">
+          <a href="cart.html"
+            ><i class="fas fa-shopping-cart"></i>
+            <span data-key="cartLink">Cart</span></a
+          >
+          <a href="login.html"
+            ><i class="fas fa-user"></i>
+            <span data-key="loginLink">Login</span></a
+          >
+          <div class="language-switcher" id="languageSwitcher">
+            <div class="current-lang">
+              <i class="fas fa-globe"></i>
+              <span data-key="language">English</span>
+              <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="language-dropdown">
+              <div class="language-option" data-lang="en">
+                <img src="https://flagcdn.com/w40/us.png" alt="English" />
+                English
+              </div>
+              <div class="language-option" data-lang="ar">
+                <img src="https://flagcdn.com/w40/sa.png" alt="Arabic" />
+                العربية
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <div class="categories">
+        <a href="#electronics" data-key="electronics">Electronics</a>
+        <a href="#fashion" data-key="fashion">Fashion</a>
+        <a href="#home" data-key="home">Home</a>
+        <a href="#beauty" data-key="beauty">Beauty</a>
+        <a href="#grocery" data-key="grocery">Grocery</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="slider">
+          <img src="images/banner1.jpg" alt="Special Offers" />
+        </div>
+      </section>
+
+      <section class="featured-products">
+        <h2 data-key="featuredProducts">Featured Products</h2>
+        <div class="product-grid">
+          <!-- Product cards will be added dynamically via JavaScript -->
+        </div>
+      </section>
+
+      <section class="deals">
+        <h2 data-key="todaysDeals">Today's Deals</h2>
+        <div class="deals-grid">
+          <!-- Deals will be added dynamically via JavaScript -->
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 data-key="aboutShevera">About Shevera</h3>
+          <ul>
+            <li><a href="#" data-key="aboutUs">About Us</a></li>
+            <li><a href="#" data-key="careers">Careers</a></li>
+            <li><a href="#" data-key="contactUs">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 data-key="help">Help</h3>
+          <ul>
+            <li><a href="#" data-key="shippingInfo">Shipping Info</a></li>
+            <li><a href="#" data-key="returns">Returns</a></li>
+            <li><a href="#" data-key="faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3 data-key="connectWithUs">Connect With Us</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-key="copyright">&copy; 2025 Shevera. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="js/translations.js"></script>
+    <script src="js/translate.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
